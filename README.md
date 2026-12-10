@@ -48,7 +48,7 @@ Most of my work is client work in private repositories, so it lives on my portfo
 
 ## Stack
 
-| | |
+| Area | Tools |
 | --- | --- |
 | **Languages** | TypeScript, JavaScript, PHP, Python, Dart, SQL |
 | **Frontend & mobile** | React, Next.js, Vue 3, Tailwind CSS, Three.js, Flutter, React Native |
