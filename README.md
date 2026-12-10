@@ -7,7 +7,7 @@
 
 I build and run full products: architecture, APIs, web and mobile apps, AI features and the DevOps that keeps them up. At **Trends Digital** (Lead Engineer & IT Team Lead) I architected and built **RealSmile**, the clear-aligner platform used by 3,000 doctors across France, Tunisia, Morocco, Algeria and other European countries, and I mentor 3 developers.
 
-**[Portfolio and case studies](https://achrefbenmehrez.vercel.app)** · [CV (PDF)](https://achrefbenmehrez.vercel.app/cv/Achref-Ben-Mehrez-CV-EN.pdf) · [Version française](https://achrefbenmehrez.vercel.app/fr/) · [LinkedIn](https://www.linkedin.com/in/achrefbenmehrez) · [achrefbenmehrez1@gmail.com](mailto:achrefbenmehrez1@gmail.com)
+**[Portfolio and case studies](https://achrefbenmehrez.vercel.app)** ([source](https://github.com/achrefbenmehrez/porfolio)) · [CV (PDF)](https://achrefbenmehrez.vercel.app/cv/Achref-Ben-Mehrez-CV-EN.pdf) · [Version française](https://achrefbenmehrez.vercel.app/fr/) · [LinkedIn](https://www.linkedin.com/in/achrefbenmehrez) · [achrefbenmehrez1@gmail.com](mailto:achrefbenmehrez1@gmail.com)
 
 ## Selected work
 
