@@ -1,36 +1,60 @@
-## Hi, I'm Achref Ben Mehrez
+<a href="https://achrefbenmehrez.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+    <img alt="Achref Ben Mehrez, Full-Stack Engineer: Web, Mobile, AI and DevOps. RealSmile: 3,000 doctors, almost 8,000 cases. Founder of BookNDish, in use at 4 venues. 4+ years, 15+ production platforms." src="assets/banner-light.png" width="100%" />
+  </picture>
+</a>
 
-**Full-stack engineer** in Tunis, Tunisia · Web, Mobile, AI & DevOps
+I build and run full products: architecture, APIs, web and mobile apps, AI features and the DevOps that keeps them up. At **Trends Digital** (Lead Engineer & IT Team Lead) I architected and built **RealSmile**, the clear-aligner platform used by 3,000 doctors across France, Tunisia, Morocco, Algeria and other European countries, and I mentor 3 developers.
 
-4+ years and 15+ production platforms delivered for healthcare, data, travel, finance and hospitality clients. At **Trends Digital** (Lead Engineer & IT Team Lead) I architected and built **RealSmile**, the clear-aligner platform used by 3,000 doctors across France, Tunisia, Morocco, Algeria and other European countries.
+**[Portfolio and case studies](https://achrefbenmehrez.vercel.app)** · [CV (PDF)](https://achrefbenmehrez.vercel.app/cv/Achref-Ben-Mehrez-CV-EN.pdf) · [Version française](https://achrefbenmehrez.vercel.app/fr/) · [LinkedIn](https://www.linkedin.com/in/achrefbenmehrez) · [achrefbenmehrez1@gmail.com](mailto:achrefbenmehrez1@gmail.com)
 
-**[Portfolio and case studies →](https://achrefbenmehrez.vercel.app)** · [CV (PDF)](https://achrefbenmehrez.vercel.app/cv/Achref-Ben-Mehrez-CV-EN.pdf) · [Version française](https://achrefbenmehrez.vercel.app/fr/)
+## Selected work
 
-### Selected work
+Most of my work is client work in private repositories, so it lives on my portfolio as case studies (personal data in screenshots is blurred).
 
-Most of my work is client work in private repositories, so it lives on my portfolio as case studies.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://achrefbenmehrez.vercel.app/en/work/realsmile/"><img src="assets/realsmile-plan-640.webp" alt="RealSmile 3D treatment plan with per-tooth movements" /></a>
+      <h3><a href="https://achrefbenmehrez.vercel.app/en/work/realsmile/">RealSmile</a></h3>
+      Clear-aligner treatment platform. 3,000 doctors, 5,000 patients, almost 8,000 cases; 8 user roles, 3 languages, 5 currencies; Flutter patient app with AI Future Smile.
+      <br /><sub>Next.js · Node.js · Prisma · MySQL · Redis · Socket.io · Flutter · Google Cloud</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://achrefbenmehrez.vercel.app/en/work/bookndish/"><img src="assets/bookndish-kitchen-640.webp" alt="BookNDish real-time kitchen display" /></a>
+      <h3><a href="https://achrefbenmehrez.vercel.app/en/work/bookndish/">BookNDish</a></h3>
+      Restaurant operations SaaS I founded and built alone: QR ordering, reservations, point of sale, kitchen display, Stripe payments. In use at 4 venues, in 9 languages.
+      <br /><sub>Laravel · Vue 3 · Inertia · PostgreSQL · Redis · WebSockets · Docker</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://achrefbenmehrez.vercel.app/en/work/smilediag/"><img src="assets/smilediag-plan-640.webp" alt="SmileDiag planning studio with staged aligners" /></a>
+      <h3><a href="https://achrefbenmehrez.vercel.app/en/work/smilediag/">SmileDiag</a></h3>
+      3D orthodontic planning: neural tooth segmentation, automatic staging, collision and bite analysis, print-ready exports. First customer: RealSmile.
+      <br /><sub>Python · FastAPI · PyTorch · Next.js · Three.js · Docker</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://achrefbenmehrez.vercel.app/en/work/data360/"><img src="assets/data360-report-640.webp" alt="Data360 report with export panel" /></a>
+      <h3><a href="https://achrefbenmehrez.vercel.app/en/work/data360/">Data360</a></h3>
+      Self-service data quality and reporting: business teams connect sources and publish Snowflake models, reports and dashboards, with lineage and rollback.
+      <br /><sub>Next.js · TypeScript · Prisma · PostgreSQL · Snowflake</sub>
+    </td>
+  </tr>
+</table>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [RealSmile](https://achrefbenmehrez.vercel.app/en/work/realsmile/) | Clear-aligner treatment platform: 3,000 doctors, 5,000 patients, almost 8,000 cases; Flutter patient app with AI Future Smile | Next.js, Node.js, Prisma, MySQL, Redis, Socket.io, Flutter, Google Cloud |
-| [BookNDish](https://achrefbenmehrez.vercel.app/en/work/bookndish/) | Restaurant operations SaaS I founded and built alone, in use at 4 venues, in 9 languages | Laravel, Vue 3, Inertia, PostgreSQL, Redis, WebSockets, Docker |
-| [SmileDiag](https://achrefbenmehrez.vercel.app/en/work/smilediag/) | 3D orthodontic planning: neural tooth segmentation, staging, collision and bite analysis | Python, FastAPI, PyTorch, Next.js, Three.js |
-| [Data360](https://achrefbenmehrez.vercel.app/en/work/data360/) | Self-service data quality and reporting on Snowflake, with lineage and versioned publishing | Next.js, TypeScript, Prisma, PostgreSQL, Snowflake |
-| [Invoice Processing](https://achrefbenmehrez.vercel.app/en/work/invoice-processing/) | Accounts-payable automation: 98% field accuracy on a 46-page benchmark, 5.5 s per page on CPU | FastAPI, Celery, PaddleOCR, Next.js, PostgreSQL |
-| [UmrahDeals](https://achrefbenmehrez.vercel.app/en/work/umrahdeals/) | Umrah travel platform; AI passport reading and a Puppeteer agent replaced manual visa entry | Next.js, Node.js, Prisma, Puppeteer, OpenAI |
-| [RevoluAI](https://achrefbenmehrez.vercel.app/en/work/revoluai/) | Multi-tenant AI content SaaS with RAG chatbots and tool-calling agents | Laravel, Flask, OpenAI, Claude, Gemini, Stripe |
+**Also:** [Invoice Processing](https://achrefbenmehrez.vercel.app/en/work/invoice-processing/) (98% field accuracy on a 46-page benchmark, 5.5 s per page on CPU) · [UmrahDeals](https://achrefbenmehrez.vercel.app/en/work/umrahdeals/) (AI passport reading and a Puppeteer agent for visa entry) · [RevoluAI](https://achrefbenmehrez.vercel.app/en/work/revoluai/) (RAG chatbots, tool-calling agents) · [SkyWings](https://achrefbenmehrez.vercel.app/en/work/skywings/) · [Compta-Air](https://achrefbenmehrez.vercel.app/en/work/compta-air/) · [DGTEC](https://achrefbenmehrez.vercel.app/en/work/dgtec/)
 
-### What I work with
+## Stack
 
-- **Languages:** TypeScript, JavaScript, PHP, Python, Dart, SQL
-- **Frontend & mobile:** React, Next.js, Vue 3, Tailwind CSS, Three.js, Flutter, React Native
-- **Backend:** Node.js, Express, Fastify, Laravel, FastAPI, Celery, REST / OpenAPI, Socket.io
-- **Data:** PostgreSQL, MySQL, MongoDB, Redis, Prisma, Snowflake
-- **AI:** OpenAI, Claude, Gemini, RAG, tool-calling agents, PyTorch, TensorFlow Lite, OCR
-- **DevOps & cloud:** Docker, GitHub Actions, GitLab CI/CD, Linux, Google Cloud, AWS, Vercel, Cloudflare, Prometheus, Grafana, Sentry
+| | |
+| --- | --- |
+| **Languages** | TypeScript, JavaScript, PHP, Python, Dart, SQL |
+| **Frontend & mobile** | React, Next.js, Vue 3, Tailwind CSS, Three.js, Flutter, React Native |
+| **Backend** | Node.js, Express, Fastify, Laravel, FastAPI, Celery, REST / OpenAPI, Socket.io |
+| **Data** | PostgreSQL, MySQL, MongoDB, Redis, Prisma, Snowflake |
+| **AI** | OpenAI, Claude, Gemini, RAG, tool-calling agents, PyTorch, TensorFlow Lite, OCR |
+| **DevOps & cloud** | Docker, GitHub Actions, GitLab CI/CD, Linux, Google Cloud, AWS, Vercel, Cloudflare, Prometheus, Grafana, Sentry |
 
-### Contact
-
-[achrefbenmehrez1@gmail.com](mailto:achrefbenmehrez1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/achrefbenmehrez) · [Portfolio](https://achrefbenmehrez.vercel.app)
-
-Open to full-stack engineering roles. English (C1), French (B2), Arabic (native).
+Open to full-stack engineering roles · English (C1), French (B2), Arabic (native)
